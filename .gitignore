@@ -1,0 +1,11 @@
+# Données téléchargées depuis Kaggle
+data/*.csv
+
+# Environnements Python et fichiers temporaires
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+Thumbs.db
